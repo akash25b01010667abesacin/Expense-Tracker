@@ -1,0 +1,6 @@
+{
+  "name": "Personal Expense Tracker & Budget Dashboard",
+  "description": "End-to-end Banking and Finance expense analytics system integrating Python ETL cleaning, Oracle SQL relational schema, PL/SQL budget validation, and Power BI-style interactive dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
